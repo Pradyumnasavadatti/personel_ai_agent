@@ -1,0 +1,314 @@
+{
+  "personal": {
+    "name": "Pradyumna Savadatti",
+    "headline": "Backend Software Engineer | Java, Spring Boot, Go | Microservices & REST APIs",
+    "location": "Bengaluru, India",
+    "summary": "Backend Software Engineer with nearly 4 years of experience building Java and Spring Boot microservices for a Verizon enterprise workflow platform used by 1,000+ engineers. Owns 5 microservices and 120+ REST APIs, tunes Oracle SQL for data-heavy workloads, and holds JUnit coverage above 90%. Hands-on with Go concurrency and agentic AI (RAG, LangChain, Google ADK, MCP); mentors junior engineers and reviews code before production.",
+    "career_start": "2023-02"
+  },
+  "contact": {
+    "email": "pradyumnasavadatti7@gmail.com",
+    "phone": "+91 7483531858",
+    "portfolio": "https://pradhoom.in",
+    "linkedin": "https://linkedin.com/in/pradyumna-savadatti-9a6149276",
+    "github": "https://github.com/Pradyumnasavadatti"
+  },
+  "experience": [
+    {
+      "title": "Software Engineer (Java Backend)",
+      "company": "Brillio",
+      "client": "Verizon",
+      "location": "Bengaluru, India",
+      "start": "2023-02",
+      "end": null,
+      "current": true,
+      "modules": ["RFDS", "Real Estate"],
+      "highlights": [
+        "Owns 5 Spring Boot microservices and 120+ RESTful APIs across Verizon's RFDS and Real Estate modules, used by 1,000+ Verizon engineers who create ~100K records every work week.",
+        "Optimizes Oracle SQL and PL/SQL across a codebase of hundreds of stored procedures; identified and tuned 9 high-latency queries that ran over 3 seconds in data-intensive transactional flows.",
+        "Maintains 90%+ JUnit test coverage on owned services and ships releases through Jenkins CI/CD pipelines across multiple environments.",
+        "Designs services around domain-driven boundaries and defines reusable API contracts consumed by React.js, Tailwind CSS and Kendo UI modules across the platform.",
+        "Mentors 2 junior engineers: breaks down requirements, reviews their code and approves changes before production deployment.",
+        "Automates recurring operational tasks with Bash scripts and cron jobs; supports production releases, debugging and issue resolution with secure coding and validation layers.",
+        "Works directly with Verizon stakeholders in Agile/Scrum sprints, using GitHub Copilot for AI-assisted development."
+      ],
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "REST APIs",
+        "Oracle",
+        "SQL",
+        "PL/SQL",
+        "JUnit",
+        "Jenkins",
+        "Bash",
+        "React.js",
+        "Tailwind CSS",
+        "Kendo UI",
+        "GitHub Copilot"
+      ],
+      "awards": ["Silver Star Award for outstanding delivery"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E., Computer Science and Engineering",
+      "institution": "Basaveshwar Engineering College",
+      "location": "Bagalkot, India",
+      "start": "2018-06",
+      "end": "2022-08"
+    }
+  ],
+  "achievements": [
+    "Silver Star Award at Brillio for outstanding delivery on the Verizon account"
+  ],
+  "skills": {
+    "languages": [
+      "Java",
+      "Go",
+      "SQL",
+      "PL/SQL",
+      "TypeScript",
+      "JavaScript",
+      "Bash",
+      "C",
+      "HTML",
+      "CSS"
+    ],
+    "backend": [
+      "Spring Boot",
+      "Microservices",
+      "RESTful APIs",
+      "API Design",
+      "Domain-Driven Design",
+      "Node.js",
+      "Express.js",
+      "WebSockets",
+      "Cobra CLI"
+    ],
+    "databases": [
+      "Oracle",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Firebase",
+      "Stored Procedures",
+      "Query Optimization",
+      "Database Design"
+    ],
+    "devops_cloud": [
+      "Kafka",
+      "Docker",
+      "Jenkins (CI/CD)",
+      "AWS",
+      "Git",
+      "Maven"
+    ],
+    "ai": [
+      "RAG Pipelines",
+      "Agentic Workflows",
+      "LangChain",
+      "Google ADK",
+      "Model Context Protocol (MCP)",
+      "OpenAI Whisper",
+      "GPT / ChatGPT APIs",
+      "FFmpeg"
+    ],
+    "testing_practices": [
+      "JUnit",
+      "Test-Driven Development",
+      "Code Reviews",
+      "Agile/Scrum",
+      "GitHub Copilot"
+    ],
+    "frontend": [
+      "React.js",
+      "Next.js",
+      "Angular",
+      "jQuery",
+      "Recoil",
+      "SCSS",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Kendo UI",
+      "Responsive Design"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Video Summarizer CLI",
+      "category": "AI / CLI",
+      "featured": true,
+      "latest": true,
+      "summary": "Go CLI that generates concise summaries from YouTube videos and local video/audio files using Whisper and GPT.",
+      "description": "Production-ready CLI built in Go with Cobra. Two ingestion pipelines: HTTP audio streaming for YouTube URLs and FFmpeg audio extraction for local media. Audio is transcribed with OpenAI Whisper and summarized with ChatGPT (GPT-3.5 Turbo). Uses goroutines, contexts and cancellation for concurrency-safe loaders and a responsive CLI, validates file types (MIME and extension checks) with robust error handling, and saves each summary to summary.txt for reuse in downstream workflows.",
+      "technologies": [
+        "Go",
+        "Cobra CLI",
+        "FFmpeg",
+        "OpenAI Whisper",
+        "ChatGPT"
+      ],
+      "github": "https://github.com/Pradyumnasavadatti/videoSummaryGenerator",
+      "live": null,
+      "demo_video": "https://drive.google.com/file/d/1nKObwwcMTdeVrojOV2uhjc9NLDJ7BDj_/view"
+    },
+    {
+      "name": "Rate Limiter",
+      "category": "Backend",
+      "featured": true,
+      "latest": false,
+      "summary": "Request-throttling component that caps API calls per client to protect backend services from overload.",
+      "description": "Request-throttling component that caps API calls per client to protect backend services from overload.",
+      "technologies": [],
+      "github": "https://github.com/Pradyumnasavadatti",
+      "live": null,
+      "demo_video": null
+    },
+    {
+      "name": "URL Shortener",
+      "category": "Backend",
+      "featured": true,
+      "latest": false,
+      "summary": "Service that generates short links and redirects them to the original URLs.",
+      "description": "Service that generates short links and redirects them to the original URLs.",
+      "technologies": [],
+      "github": "https://github.com/Pradyumnasavadatti",
+      "live": null,
+      "demo_video": null
+    },
+    {
+      "name": "OTP Authentication System",
+      "category": "Backend",
+      "featured": true,
+      "latest": false,
+      "summary": "Backend authentication service with email OTP verification at signup and JWT-secured login.",
+      "description": "Backend authentication service. On signup, users receive a time-based one-time password at their email address to verify registration. Login is secured with JWT tokens.",
+      "technologies": ["Node.js", "Express.js", "MongoDB", "Redis", "JWT"],
+      "github": "https://github.com/Pradyumnasavadatti/todo-backend",
+      "live": null,
+      "demo_video": null
+    },
+    {
+      "name": "TodoX",
+      "category": "Full stack",
+      "featured": true,
+      "latest": false,
+      "summary": "Task tracker with filtering and a kanban board.",
+      "description": "Full-stack task tracker and management website. Users can add, view and filter tasks, and manage them visually on a kanban board. Backend in Node.js and Express; frontend in React with Tailwind CSS and shadcn.",
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Recoil",
+        "SCSS",
+        "Tailwind CSS",
+        "shadcn/ui"
+      ],
+      "github": "https://github.com/Pradyumnasavadatti/taskManager",
+      "live": "https://todox-7.web.app/",
+      "demo_video": null
+    },
+    {
+      "name": "Color Clash: Ball Blaster",
+      "category": "Game",
+      "featured": false,
+      "latest": false,
+      "summary": "Browser game built on HTML Canvas with precise collision detection and escalating difficulty.",
+      "description": "Browser game built with HTML Canvas and JavaScript, focused on precise collision detection. As players advance, enemies level up and grow in density and speed, giving an escalating difficulty curve.",
+      "technologies": ["JavaScript", "HTML Canvas"],
+      "github": null,
+      "live": "https://color-clash-ball-blaster.web.app/",
+      "demo_video": null
+    },
+    {
+      "name": "Virtual Tourist Guide",
+      "category": "Frontend",
+      "featured": false,
+      "latest": false,
+      "summary": "Virtual guide to Bagalkot with personalized recommendations and voice navigation.",
+      "description": "Virtual guide to Bagalkot: explore nearby attractions, find accommodation and local food. Offers personalized recommendations based on user preferences and voice navigation.",
+      "technologies": ["React.js", "Firebase"],
+      "github": "https://github.com/Pradyumnasavadatti/Virtual-Tourist-Guide",
+      "live": "https://virtual-tou.web.app/",
+      "demo_video": null
+    },
+    {
+      "name": "Google Docs Clone",
+      "category": "Frontend",
+      "featured": false,
+      "latest": false,
+      "summary": "Pixel-close replica of the Google Docs frontend.",
+      "description": "Close visual replica of the Google Docs frontend built with React.js and Tailwind CSS, with careful attention to layout and detail.",
+      "technologies": ["React.js", "Tailwind CSS"],
+      "github": "https://github.com/Pradyumnasavadatti/Google-docs-clone",
+      "live": "https://docs-clone-989bc.web.app/",
+      "demo_video": null
+    },
+    {
+      "name": "Dating App",
+      "category": "Full stack",
+      "featured": false,
+      "latest": false,
+      "summary": "Dating app with friend-only chatrooms and tiered profile-view limits.",
+      "description": "Dating app with private chatrooms accessible only to connected friends. Premium users can view 10 profiles per hour; standard users can view 5.",
+      "technologies": ["Angular", "Spring Boot"],
+      "github": null,
+      "live": null,
+      "demo_video": null,
+      "note": "No public repo or live link; screenshots are shown on the portfolio."
+    },
+    {
+      "name": "Quiz App",
+      "category": "Frontend",
+      "featured": false,
+      "latest": false,
+      "summary": "Quiz app with multiple quiz types and performance-based titles.",
+      "description": "Quiz app offering a variety of quiz types. Players can play the whole collection, and their performance earns them a title.",
+      "technologies": ["Angular"],
+      "github": null,
+      "live": null,
+      "demo_video": null,
+      "note": "No public repo or live link; screenshots are shown on the portfolio."
+    },
+    {
+      "name": "New York Times Articles",
+      "category": "Frontend",
+      "featured": false,
+      "latest": false,
+      "summary": "Article browser built on the New York Times API, grouped by category.",
+      "description": "Browse New York Times articles fetched from the NYT API and organized by category.",
+      "technologies": ["React.js", "SCSS", "NYT API"],
+      "github": "https://github.com/Pradyumnasavadatti/nyt",
+      "live": "https://project-nyt-6d1bf.web.app/",
+      "demo_video": null
+    },
+    {
+      "name": "Portfolio Website (current)",
+      "category": "Frontend",
+      "featured": false,
+      "latest": false,
+      "summary": "Current personal portfolio site.",
+      "description": "Current personal portfolio showcasing projects, skills and experience.",
+      "technologies": [],
+      "github": null,
+      "live": "https://pradhoom.in",
+      "demo_video": null
+    },
+    {
+      "name": "Portfolio Website v1",
+      "category": "Frontend",
+      "featured": false,
+      "latest": false,
+      "summary": "First version of the personal portfolio.",
+      "description": "Earlier interactive portfolio showing project details and technical skills.",
+      "technologies": ["React.js", "jQuery"],
+      "github": null,
+      "live": "https://portfolio-55a1e.web.app",
+      "demo_video": null
+    }
+  ]
+}
